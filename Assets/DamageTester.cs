@@ -1,4 +1,5 @@
 using UnityEngine;
+using static UnityEngine.GraphicsBuffer;
 
 public class DamageTester : MonoBehaviour
 {
@@ -6,7 +7,7 @@ public class DamageTester : MonoBehaviour
 
     void Start()
     {
-        target = FindObjectOfType<SimpleHealth>();
+        target = FindFirstObjectByType<SimpleHealth>();
     }
 
     void Update()
@@ -18,7 +19,7 @@ public class DamageTester : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.H))
         {
-            Debug.Log("Target HP is: " + target.Health);
+            Debug.Log(target.Health);
         }
     }
 }

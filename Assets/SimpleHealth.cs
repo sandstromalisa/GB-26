@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class SimpleHealth : MonoBehaviour
 {
-    [SerializeField] private int health = 100;
+    public int health = 100;
 
     public int Health => health; // Getter (encapsulation)
 
